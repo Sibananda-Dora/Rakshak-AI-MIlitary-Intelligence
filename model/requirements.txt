@@ -1,0 +1,50 @@
+# Core ML/AI Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.13.0
+tensorflow-hub>=0.14.0
+
+# API & Server
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Computer Vision
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+Pillow>=10.0.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+numba>=0.57.0
+
+# NLP & Transformers
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+
+# Vector Database
+chromadb>=0.4.0
+
+# LLM API
+groq>=0.4.0
+
+# Document Processing
+pypdf>=3.15.0
+pymupdf>=1.22.0
+
+# Graph Workflow
+langgraph>=0.0.20
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+langchain-groq>=0.0.1
+langchain-experimental>=0.0.47
+
+# Utilities
+pydantic>=2.0.0
+python-dateutil>=2.8.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# Optional but recommended
+tqdm>=4.65.0
